@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 44" width="236" height="44" role="img" aria-label="ashish.vulnsocial.com">
-  <rect x=".5" y=".5" width="235" height="43" rx="21.5" fill="#07070c" stroke="#f3ece0" stroke-opacity=".16"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 44" width="250" height="44" role="img" aria-label="ashish.vulnsocial.com">
+  <rect x=".5" y=".5" width="249" height="43" rx="21.5" fill="#07070c" stroke="#f3ece0" stroke-opacity=".16"/>
   <circle cx="20" cy="22" r="3" fill="#ffb38a"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
   <text x="32" y="27.5" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif" font-style="italic" font-size="17" fill="#f3ece0">ashish.vulnsocial.com</text>
-  <text x="218" y="27" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif" font-size="13" fill="#a39d94" text-anchor="end">↗</text>
+  <text x="232" y="27" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif" font-size="13" fill="#a39d94" text-anchor="end">↗</text>
 </svg>

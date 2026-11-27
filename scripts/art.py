@@ -432,7 +432,7 @@ def showcase():
 
 # ---------------------------------------------------------------- links
 def link(label, col):
-    w = int(62 + len(label) * 8.3)
+    w = int(74 + len(label) * 8.4)
     h = 44
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}">
   <rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="{h / 2 - .5}" fill="{INK}" stroke="{IVORY}" stroke-opacity=".16"/>
