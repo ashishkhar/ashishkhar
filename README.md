@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://ashish.vulnsocial.com">
-  <img src="assets/hero.svg" width="100%" alt="Ashish Kharbanda — AI security research and applied AI R&D. LLM honeypots, zero-shot aerial vision, agentic SOC models, live CVE intelligence." />
+  <img src="assets/hero.svg" width="100%" alt="Ashish Kharbanda — a generative flow-field portrait. AI security research and applied AI R&D." />
 </a>
 
 <br />
@@ -13,7 +13,7 @@
 
 <br /><br />
 
-<img src="assets/pillars.svg" width="100%" alt="What I build: LLM honeypots, aerial weapon vision, agentic SOC, threat intel." />
+<img src="assets/studies.svg" width="100%" alt="Four abstract studies of the work: Deception, Perception, Autonomy, Signal." />
 
 <br /><br />
 
